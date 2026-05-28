@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Ámbar Mateo</title>
+   <link rel="stylesheet" href="Style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">AM</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-section">
+        <div class="contact-container">
+            
+            <div class="contact-info">
+                <h2>¡Hablemos!</h2>
+                <p>¿Tienes un proyecto en mente o necesitas asistencia técnica? Ponte en contacto conmigo hoy mismo.</p>
+                
+                <div class="info-item">
+                    <span>📍</span> Santo Domingo, República Dominicana
+                </div>
+                <div class="info-item">
+                    <span>📧</span> ambar.mateo@email.com
+                </div>
+                <div class="info-item">
+                    <span>📞</span> +1 (809) 555-0123
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('¡Mensaje enviado con éxito! (Simulación)');">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo Electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿En qué puedo ayudarte?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ámbar Mateo. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
